@@ -13,8 +13,6 @@ async function buscarCEP(cep) {
 
   let resposta = { ...(await urlResponse) };
 
-  console.log(resposta);
-
   preencherCampos(resposta.address, resposta.district, resposta.city, resposta.state);
 }
 
